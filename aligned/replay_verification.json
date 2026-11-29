@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "half_floor_prediction_max_error": 0.0,
+  "half_floor_bootstrap_reproduced": true,
+  "positions_per_arm_per_floor": 196608,
+  "distinct_documents": 1024,
+  "contexts_dropped": 0,
+  "post_confirmation_sensitivity": true,
+  "python": "3.13.5",
+  "numpy": "2.3.1",
+  "tables": [
+    {
+      "table": "conditions",
+      "rows": 72,
+      "largest_absolute_numeric_difference": 0.0
+    },
+    {
+      "table": "paired_intervals",
+      "rows": 30,
+      "largest_absolute_numeric_difference": 0.0
+    },
+    {
+      "table": "setting_draw_differences",
+      "rows": 36,
+      "largest_absolute_numeric_difference": 0.0
+    }
+  ],
+  "pooled_conditional_bootstrap_max_error": 0.0,
+  "candidates_independently_checked": 372,
+  "heads_matched_and_hashed": 12,
+  "full_refit": false
+}

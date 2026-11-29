@@ -38,6 +38,7 @@ The public `documents.jsonl` maps each ordered passage within its corpus to its 
 
 - `expected/conditions.csv` records the 72 floor–model–corpus–draw–procedure combinations, including context breaches across all issued distributions and breaches among realised outside targets. Outside ratios and threshold comparisons use the tolerances in the code.
 - `expected/setting_draw_differences.csv` gives 36 paired differences. `expected/paired_intervals.csv` gives the pooled, corpus-specific and model-specific conditional and crossed intervals.
+- `expected/locked_panel/` contains the original aggregate tables at 0.50, including the interval for each model–corpus pair, per-draw inside and outside loss contributions, and counts of passage-bound breaches. The three all-floor tables above are the direct outputs of the replay command.
 - `provenance/guide_scores.csv` records the two guide losses for every candidate. `selected_heads.csv` links each numerical stream to the chosen candidate and original fitted-head digest. The public replay needs the numerical predictions; the fitted-head binaries are unnecessary for these calculations.
 - `provenance/original_protocol.md` preserves the author-side protocol, including the historical filenames it used. `lock_summary.json` records its timestamp, primary contrast, bootstrap settings and original protocol digest. `upstream_snapshots.json` identifies the exact public upstream data and model revisions.
 
