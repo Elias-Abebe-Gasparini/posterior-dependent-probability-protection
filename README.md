@@ -35,4 +35,8 @@ The two UCI datasets underpin the geometric diagnostic. The frozen language mode
 
 The original sources retain their respective terms. In particular, CodeSearchNet documents separate licences for the repositories contributing its code samples. SciQ carries a non-commercial licence and the AG News card identifies research-use restrictions. See the [CodeSearchNet licence notes](https://github.com/github/CodeSearchNet#licenses), [SciQ dataset card](https://huggingface.co/datasets/allenai/sciq), [AG News dataset card](https://huggingface.co/datasets/fancyzhx/ag_news), [UCI optical digits](https://doi.org/10.24432/C50P49) and [UCI diagnostic breast cancer](https://doi.org/10.24432/C5DW2B).
 
-The citation metadata describe this research software and derived data. No additional reuse licence for the author's original materials has been selected in this edition.
+## Licensing and citation
+
+The original code and accompanying software documentation are released under the [MIT licence](LICENSE). Original derived numerical data are released under [CC BY 4.0](LICENSE-DATA.md). The upstream sources retain their own terms.
+
+Cite Elias Abebe Gasparini, *Online learning with posterior-dependent probability protection — numerical reproduction materials*, version 1.0.0 (2026). [Versioned release](https://github.com/Elias-Abebe-Gasparini/posterior-dependent-probability-protection/releases/tag/v1.0.0) · [Citation metadata](CITATION.cff)
