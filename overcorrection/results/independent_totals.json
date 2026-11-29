@@ -1,0 +1,18 @@
+{
+  "N": 196608,
+  "fixed_actions": 44216,
+  "fully_avoidable": 20681,
+  "both_adjust": 23535,
+  "fully_avoidable_fixed_path": 20820,
+  "outside": 36951,
+  "outside_avoidable": 1767,
+  "full_nats": 111.67915145630943,
+  "switched_at_dyn_nats": 96.62762249184601,
+  "switched_at_fix_nats": 100.22772783752757,
+  "history_at_fixed_rule_nats": 15.05152896446341,
+  "avoidable_at_dyn_nats": 61.44029273927491,
+  "both_at_dyn_nats": 35.18732975257111,
+  "avoidable_inside_nats": 123.16704244754766,
+  "avoidable_outside_nats": -61.726749708272756,
+  "excess_specialist_mass_avoidable_sum": 351.3757719065786
+}

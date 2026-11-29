@@ -1,0 +1,18 @@
+{
+  "reference_alone": {
+    "positions": 14768,
+    "outside_targets": 1356,
+    "summed_cost": 46.883350481617065,
+    "fraction_fixed_only": 0.7140853923891495,
+    "conditional_issued_cost": 0.0031746580770325747,
+    "contribution_per_panel_position": 0.00023846105184741753
+  },
+  "both_raw_branches": {
+    "positions": 5913,
+    "outside_targets": 411,
+    "summed_cost": 14.556942257644627,
+    "fraction_fixed_only": 0.2859146076108505,
+    "conditional_issued_cost": 0.0024618539248511123,
+    "contribution_per_panel_position": 7.404043710146397e-05
+  }
+}

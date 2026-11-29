@@ -1,0 +1,10 @@
+{
+  "cells": 12,
+  "positions": 196608,
+  "specialist_projections": 23536,
+  "floor_breaches": 0,
+  "passage_bound_breaches": 0,
+  "mean_nll": 2.7291976287088304,
+  "max_abs_cell_mean_nll_error": 5.773159728050814e-15,
+  "max_abs_stream_identity_error": 1.1368683772161603e-13
+}

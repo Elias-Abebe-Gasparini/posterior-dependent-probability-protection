@@ -17,6 +17,10 @@ python supporting/check_results.py
 
 At the prespecified floor of 0.50, dynamic minus fixed loss is −0.000568 nats per token, with a paired 95% interval of [−0.000725, −0.000386]. Each procedure was evaluated at the same 196,608 positions from 1,024 distinct documents. Both met the floor at every evaluated position. The interval conditions on the fitted heads. The [aligned replay guide](aligned/README.md) gives the estimand, sampling units, input fields and floor-sensitivity analyses.
 
+## When the fixed floor overcorrects
+
+The fixed floor intervened at 44,216 positions. At 20,681 of these, the local mixture on the dynamic trajectory already satisfied the required floor. A policy that skips wholly unnecessary corrections and updates its own weights recovered 65.1% of the fixed-to-dynamic loss improvement in a retrospective analysis of the same panel. The policy saved 0.000370 nats per token versus the fixed floor (paired conditional 95% interval [0.000202, 0.000508]). [Two-page analysis](overcorrection/Fixed_floor_overcorrection.pdf) · [Code, results and instructions](overcorrection/README.md)
+
 ## Supporting analyses
 
 | Files in `supporting/` | What can be checked |
@@ -39,4 +43,4 @@ The original sources retain their respective terms. In particular, CodeSearchNet
 
 The original code and accompanying software documentation are released under the [MIT licence](LICENSE). Original derived numerical data are released under [CC BY 4.0](LICENSE-DATA.md). The upstream sources retain their own terms.
 
-Cite Elias Abebe Gasparini, *Online learning with posterior-dependent probability protection — numerical reproduction materials*, version 1.0.0 (2026). [Versioned release](https://github.com/Elias-Abebe-Gasparini/posterior-dependent-probability-protection/releases/tag/v1.0.0) · [Citation metadata](CITATION.cff)
+Cite Elias Abebe Gasparini, *Online learning with posterior-dependent probability protection — numerical reproduction materials*, version 1.1.0 (2026). [Versioned release](https://github.com/Elias-Abebe-Gasparini/posterior-dependent-probability-protection/releases/tag/v1.1.0) · [Citation metadata](CITATION.cff)

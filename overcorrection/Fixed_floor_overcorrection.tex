@@ -1,0 +1,67 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,booktabs,microtype}
+\usepackage[margin=25mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\title{When a fixed probability floor overcorrects}
+\author{Supplementary analysis for the \emph{Neural Networks} manuscript}
+\date{29 November 2026}
+\begin{document}
+\begin{center}
+{\Large\bfseries When a fixed probability floor overcorrects}\par
+Supplementary analysis of \emph{Online learning with posterior-dependent probability protection}\par
+29 November 2026
+\end{center}
+\section*{Corrections avoidable before the target is observed}
+At the published floor of $\rho=0.5$, the fixed rule corrected the specialist at 44,216 of 196,608 evaluated positions. At 20,681 of those positions (46.77\%), the uncorrected local mixture already met the floor under the dynamic predictor's incoming weights. The fixed rule therefore shifted probability to the outside vocabulary even though the reference already supplied enough. The unnecessary shift averaged 1.699 percentage points of the specialist's probability mass across those 20,681 positions.
+
+Let $r=p(U)/q(U)$ be the specialist-to-reference ratio of outside mass and $w$ the pre-target local specialist weight. The fixed rule changes the specialist whenever $r<\rho$. Its correction is wholly avoidable at that state precisely when
+\[
+ r<\rho \quad\text{and}\quad (1-w)+wr\ge\rho .
+\]
+In 14,768 of the 20,681 wholly avoidable cases, the frozen branch alone covered the floor ($w\le 0.5$). In the other 5,913, the frozen branch and the uncorrected specialist covered it together. This classification uses the published learner's local-mixture constraint before the outer prediction is issued. Table~\ref{tab:when} keeps both incoming weights fixed and changes only the projection applied to the current prediction.
+
+\begin{table}[h]
+\centering
+\caption{One-step fixed minus dynamic issued negative log likelihood, in nats. The last column divides each group's total by all 196,608 positions. Positive values indicate a cost of the fixed rule.}\label{tab:when}
+\small
+\begin{tabular}{lrrrr}\toprule
+Prior to observing the target & Positions & Outside targets & Per group token & Per panel token\\\midrule
+Neither needs correction & 152,392 & 34,512 & 0 & 0\\
+Fixed correction wholly avoidable & 20,681 & 1,767 & 0.002971 & 0.000313\\
+Both require correction & 23,535 & 672 & 0.001495 & 0.000179\\\midrule
+All positions & 196,608 & 36,951 & 0.000491 & 0.000491\\\bottomrule
+\end{tabular}
+\end{table}
+
+The realised cost depends on where the next target falls. Among the wholly avoidable cases, the fixed rule cost 0.006512 nats per supported target (18,914 positions), whereas it saved 0.034933 nats per outside target (1,767 positions). The former were sufficiently numerous to leave a net fixed-rule cost of 0.002971 nats per affected position. The comparison concerns the issued mixture. The realised specialist-alone loss difference on the same positions has the opposite sign.
+
+Frequency and cost also differed across corpora. SciQ contained 14,662 wholly avoidable updates in 98,304 positions, costing 0.001001 nats per affected position. Python contained 6,019 in 98,304, costing 0.007770. This comparison describes the observed order and heads. On the fixed predictor's own prior history the count was 20,820 and the corresponding cost was 0.003061 nats per affected position.
+
+\newpage
+\section*{What the unnecessary corrections cost over a stream}
+
+A single changed prediction can alter every later posterior. To measure that effect, an intermediate policy starts from the fixed rule and skips its correction whenever the raw local mixture already meets the floor. Whenever correction is needed, it applies the fixed specialist floor in full. It updates both posterior weights from its own probabilities, starts each passage with equal local weights and retains the outer weight across passages. The same twelve fitted heads and the same observations are used for all three policies.
+
+\begin{table}[h]
+\centering
+\caption{Own-history comparisons at the matched floor, averaged equally across twelve model--corpus--draw streams. The paired 95\% percentile intervals resample source documents or repositories, conditional on the fitted heads. Values are nats per evaluated token.}\label{tab:stream}
+\small
+\begin{tabular}{lrr}\toprule
+Difference in mean loss & Estimate & Paired 95\% interval\\\midrule
+Fixed minus skip-when-covered & 0.000370 & [0.000202, 0.000508]\\
+Skip-when-covered minus dynamic & 0.000198 & [0.000146, 0.000249]\\
+Fixed minus dynamic & 0.000568 & [0.000386, 0.000725]\\\bottomrule
+\end{tabular}
+\end{table}
+
+Skipping only the fully redundant corrections recovered 65.1\% of the observed fixed-to-dynamic loss difference. Applying the minimum correction when protection was still needed accounted for the remaining 34.9\% along this particular policy comparison. These percentages describe the point estimates; the decomposition depends on the intermediate policy. Fixed, intermediate and dynamic policies projected at 44,216, 23,536 and 23,535 positions respectively. All three had zero observed context-floor breaches in 196,608 evaluations and zero passage-bound breaches in 6,144 passage evaluations per policy.
+
+The one-step and stream calculations answer different questions. Holding the dynamic weights fixed, the immediate total cost of substituting the fixed rule was 0.000491 nats per panel token. The difference between this and the complete-policy contrast was 0.000077 nats per token, attributable to evaluating the fixed rule on its own history. The intermediate-policy analysis instead lets each history evolve after every change. Its 65.1\% estimate should therefore be interpreted as the saving obtained by implementing the skip decision throughout the observed streams.
+
+\paragraph{Sampling and interpretation.} The panel contains 1,024 distinct documents, with 512 SciQ documents and one function from each of 512 Python repositories. Two models, three fits per model and corpus, and 32 positions per passage yield 196,608 evaluations per policy. The complete likelihood was recomputed for each of the 20,000 paired cluster resamples. The mechanism and intermediate policy were investigated after the original confirmation results were known. The intervals quantify sampling variation on this panel conditional on the fits; new domains, independent fits and downstream decisions require their own evaluation.
+
+\paragraph{Reproduction.} The input probabilities, group masses, head-selection records and original bootstrap counts are available in the \href{https://github.com/Elias-Abebe-Gasparini/posterior-dependent-probability-protection/releases/tag/v1.0.0}{version 1.0.0 reproduction materials}. The accompanying scripts and tables provide the retrospective decomposition and intermediate-policy replay.
+\end{document}

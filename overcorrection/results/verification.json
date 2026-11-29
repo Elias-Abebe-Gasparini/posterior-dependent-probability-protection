@@ -1,0 +1,30 @@
+{
+  "repository_version": "v1.0.0",
+  "commit": "f449a990f5fc3c024b324cc5f8fcb68b4fe06d20",
+  "rho": 0.5,
+  "positions": 196608,
+  "outside_targets": 36951,
+  "dropped_positions": 0,
+  "fixed_minus_dynamic_nats_per_position": 0.0005680295382505023,
+  "released_dynamic_minus_fixed": {
+    "scope": "all",
+    "interval": "conditional",
+    "role": "PRIMARY",
+    "difference": "-0.0005680295382505234",
+    "low": "-0.0007254960943844199",
+    "high": "-0.00038563496486988255",
+    "model_corpus_settings": "4",
+    "fitted_draws_per_setting": "3",
+    "distinct_documents": "1024",
+    "setting_draw_positions": "196608",
+    "bootstrap_replicates": "20000"
+  },
+  "maximum_absolute_errors": {
+    "replay_vs_archived": 0.0,
+    "independent_one_step_vs_live": 7.105427357601002e-15,
+    "decomposition": 7.105427357601002e-15
+  },
+  "numpy": "2.3.1",
+  "history_conditioning": "Pre-target archived order; within-regime columns are descriptive.",
+  "aligned_input_checksums": 32
+}
