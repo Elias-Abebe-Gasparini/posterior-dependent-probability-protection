@@ -1,0 +1,14 @@
+{
+  "locked_utc": "2026-11-23T06:57:18.312743+00:00",
+  "new_predictions_computed": false,
+  "external_preregistration": false,
+  "distinct_documents": 1024,
+  "python_repositories": 512,
+  "model_corpus_settings": 4,
+  "fitted_draws_per_setting": 3,
+  "setting_draw_positions": 196608,
+  "primary_contrast": "aligned_dynamic_minus_equally_aligned_fixed",
+  "primary_bootstrap_replicates": 20000,
+  "primary_bootstrap_seed": 2026112303,
+  "original_protocol_sha256": "364b3754511951d04e322ccd3276e5cc063800b63848fc1739d058ffee674502"
+}

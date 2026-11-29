@@ -1,0 +1,30 @@
+[
+  {
+    "repository": "openai-community/gpt2",
+    "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e"
+  },
+  {
+    "repository": "fancyzhx/ag_news",
+    "revision": "eb185aade064a813bc0b7f42de02595523103ca4"
+  },
+  {
+    "repository": "EleutherAI/pythia-70m-deduped",
+    "revision": "e93a9faa9c77e5d09219f6c868bfc7a1bd65593c"
+  },
+  {
+    "repository": "code-search-net/code_search_net",
+    "revision": "bd0cf261e357a3eb5c8fba490d23ec1a1cd59555"
+  },
+  {
+    "repository": "allenai/sciq",
+    "revision": "2c94ad3e1aafab77146f384e23536f97a4849815"
+  },
+  {
+    "repository": "HuggingFaceTB/SmolLM2-1.7B",
+    "revision": "effd688a12921b4cc83e3312b6feb579f70f9c71"
+  },
+  {
+    "repository": "HuggingFaceTB/SmolLM2-360M",
+    "revision": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+  }
+]

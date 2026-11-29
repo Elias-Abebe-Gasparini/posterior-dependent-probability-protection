@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this numerical reproduction material when using its code or data."
+type: software
+title: "Online learning with posterior-dependent probability protection — numerical reproduction materials"
+authors:
+  - family-names: Gasparini
+    given-names: Elias Abebe
+    affiliation: Yonsei University
+    orcid: "https://orcid.org/0009-0009-4095-614X"
+keywords:
+  - online learning
+  - probability protection
+  - language model adaptation
+  - numerical reproduction

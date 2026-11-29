@@ -1,0 +1,9 @@
+stage,configurations,events,slow,observed_at_step1
+pilot,1720,1522,435,145
+motion_1,1096,926,356,45
+motion_16,1096,1029,128,484
+motion_64,1096,993,114,590
+transfer_algebraic_16,377,368,22,38
+transfer_algebraic_64,377,373,7,114
+transfer_tanh_16,475,463,23,130
+transfer_tanh_64,475,471,10,235
