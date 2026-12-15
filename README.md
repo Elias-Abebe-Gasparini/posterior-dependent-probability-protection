@@ -47,4 +47,4 @@ The original sources retain their respective terms. In particular, CodeSearchNet
 
 The original code and accompanying software documentation are released under the [MIT licence](LICENSE). Original derived numerical data are released under [CC BY 4.0](LICENSE-DATA.md). The upstream sources retain their own terms.
 
-Cite Elias Abebe Gasparini, *Online learning with posterior-dependent probability protection — numerical reproduction materials*, version 1.2.0 (2026). [Versioned release](https://github.com/Elias-Abebe-Gasparini/posterior-dependent-probability-protection/releases/tag/v1.2.0) · [Citation metadata](CITATION.cff)
+Cite Elias Abebe Gasparini, *Online learning with posterior-dependent probability protection — numerical reproduction materials*, commit 4f55c4a (2026). [Permanent numerical snapshot](https://github.com/Elias-Abebe-Gasparini/posterior-dependent-probability-protection/tree/4f55c4a5206610be8e029e9670e97aef72b49f84) · [Citation metadata](CITATION.cff)

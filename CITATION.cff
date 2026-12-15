@@ -12,8 +12,7 @@ keywords:
   - probability protection
   - language model adaptation
   - numerical reproduction
-version: "1.2.0"
-date-released: 2026-12-15
+commit: "4f55c4a5206610be8e029e9670e97aef72b49f84"
 repository-code: "https://github.com/Elias-Abebe-Gasparini/posterior-dependent-probability-protection"
-url: "https://github.com/Elias-Abebe-Gasparini/posterior-dependent-probability-protection/releases/tag/v1.2.0"
-license-url: "https://github.com/Elias-Abebe-Gasparini/posterior-dependent-probability-protection/blob/v1.2.0/README.md#licensing-and-citation"
+url: "https://github.com/Elias-Abebe-Gasparini/posterior-dependent-probability-protection/tree/4f55c4a5206610be8e029e9670e97aef72b49f84"
+license-url: "https://github.com/Elias-Abebe-Gasparini/posterior-dependent-probability-protection/blob/4f55c4a5206610be8e029e9670e97aef72b49f84/README.md#licensing-and-citation"
