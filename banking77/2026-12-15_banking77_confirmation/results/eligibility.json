@@ -1,0 +1,10 @@
+{
+  "raw_rows": 3080,
+  "unique_normalised_queries": 3079,
+  "eligible": 3072,
+  "dispositions": {
+    "eligible": 3072,
+    "training_overlap": 7,
+    "same_label_duplicate": 1
+  }
+}

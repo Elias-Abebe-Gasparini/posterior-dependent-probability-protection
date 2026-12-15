@@ -1,0 +1,12 @@
+{
+  "lock_sha256": "79a222c1e0d9ee74fcc97c595b632fcaa9a0e844e04128f859d5030520427f7a",
+  "source_sha256": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+  "eligible_count": 3072,
+  "independently_replayed_predictions": 864,
+  "all_sampled_top1_agree": true,
+  "max_absolute_numeric_error": 1.9984014443252818e-15,
+  "both_primary_recounts_agree": true,
+  "all_probe_assignments_verified": true,
+  "feedback_training_only": true,
+  "verification_utc": "2026-12-14T17:17:07.572777+00:00"
+}

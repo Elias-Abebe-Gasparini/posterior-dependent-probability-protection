@@ -1,0 +1,15 @@
+{
+  "policy_practical_confirmation": true,
+  "policy_criteria": {
+    "net_at_least_5": true,
+    "positive_interval": true,
+    "two_positive_families": true,
+    "ten_distinct_switches": true,
+    "inside_lower_bound_above_minus_one": true
+  },
+  "matched_nominal_interval_positive": true,
+  "matched_sequential_confirmation": true,
+  "matched_point_at_least_five": false,
+  "paired_bootstrap_replicates": 5000,
+  "seed": 952072
+}

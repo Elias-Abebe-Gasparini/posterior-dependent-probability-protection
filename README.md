@@ -21,6 +21,10 @@ At the prespecified floor of 0.50, dynamic minus fixed loss is −0.000568 nats 
 
 The fixed floor intervened at 44,216 positions. At 20,681 of these, the local mixture on the dynamic trajectory already satisfied the required floor. A policy that skips wholly unnecessary corrections and updates its own weights recovered 65.1% of the fixed-to-dynamic loss improvement in a retrospective analysis of the same panel. The policy saved 0.000370 nats per token versus the fixed floor (paired conditional 95% interval [0.000202, 0.000508]). [Two-page analysis](overcorrection/Fixed_floor_overcorrection.pdf) · [Code, results and instructions](overcorrection/README.md)
 
+## When protection changes intent routing
+
+On the official BANKING77 test, after a concentrated feedback history, dynamic protection at matched specialist strength prevented 21 cross-family errors and introduced none over 8,376 outside-family evaluations. Seventeen changes recovered the exact intent. The equal-family reduction was 2.54 errors per 1,000 (95% paired interval 1.47 to 3.70). The separately tuned policy comparison also reflects a difference in card-payment specialist strength. [Routing results, design and reproduction instructions](banking77/README.md)
+
 ## Supporting analyses
 
 | Files in `supporting/` | What can be checked |
@@ -35,7 +39,7 @@ On the identifier panel, three adaptive predictors were each correct on the same
 
 ## Sources and scope
 
-The two UCI datasets underpin the geometric diagnostic. The frozen language models and original language corpora can be obtained from their providers. The exact revisions used for the language experiments are in [the upstream revision list](supporting/upstream_revisions.json). Model weights, text, tokenised windows, source code examples, generated identifiers, and the author's private archive are excluded from this distribution. Here, replay starts from recorded probabilities or outcomes. An independent refit would also require obtaining the upstream assets, recreating the feature extraction and rerunning model fitting.
+The two UCI datasets underpin the geometric diagnostic. The frozen language models and original language corpora can be obtained from their providers. The exact revisions used for the language experiments are in [the upstream revision list](supporting/upstream_revisions.json). Upstream pretrained weights, original request and corpus text, tokenised windows, source code examples, generated identifiers, and the author's private archive are excluded from this distribution. The BANKING77 folder supplies the fitted routing heads, representations and training-only history assignments for a causal replay. In the language-model experiments, replay starts from recorded probabilities or outcomes. An independent refit would also require obtaining the upstream assets, recreating the feature extraction and rerunning model fitting.
 
 The original sources retain their respective terms. In particular, CodeSearchNet documents separate licences for the repositories contributing its code samples. SciQ carries a non-commercial licence and the AG News card identifies research-use restrictions. See the [CodeSearchNet licence notes](https://github.com/github/CodeSearchNet#licenses), [SciQ dataset card](https://huggingface.co/datasets/allenai/sciq), [AG News dataset card](https://huggingface.co/datasets/fancyzhx/ag_news), [UCI optical digits](https://doi.org/10.24432/C50P49) and [UCI diagnostic breast cancer](https://doi.org/10.24432/C5DW2B).
 
@@ -43,4 +47,4 @@ The original sources retain their respective terms. In particular, CodeSearchNet
 
 The original code and accompanying software documentation are released under the [MIT licence](LICENSE). Original derived numerical data are released under [CC BY 4.0](LICENSE-DATA.md). The upstream sources retain their own terms.
 
-Cite Elias Abebe Gasparini, *Online learning with posterior-dependent probability protection — numerical reproduction materials*, version 1.1.0 (2026). [Versioned release](https://github.com/Elias-Abebe-Gasparini/posterior-dependent-probability-protection/releases/tag/v1.1.0) · [Citation metadata](CITATION.cff)
+Cite Elias Abebe Gasparini, *Online learning with posterior-dependent probability protection — numerical reproduction materials*, version 1.2.0 (2026). [Versioned release](https://github.com/Elias-Abebe-Gasparini/posterior-dependent-probability-protection/releases/tag/v1.2.0) · [Citation metadata](CITATION.cff)

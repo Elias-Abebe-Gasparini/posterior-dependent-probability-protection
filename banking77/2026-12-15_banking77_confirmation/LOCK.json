@@ -1,0 +1,36 @@
+{
+  "locked_utc": "2026-12-14T17:09:47.849277+00:00",
+  "source_url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/9d081458ff52e53cf7e848f414e6e9344e4e6696/banking_data/test.csv",
+  "encoder_revision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+  "encoder": {
+    "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+    "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+    "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+    "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3"
+  },
+  "development": {
+    "SHA256SUMS": "8e5325421e6a76acf86c815a4a4a473cb8d2d4ce4b8f0d5ce8d6cf74bc5095c8",
+    "PROTOCOL.md": "675c9e182403b2d15d63aa4ee921009531fae61a73175a7b6405ca1056f754dd",
+    "inputs/banking77_train.csv": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+    "inputs/embeddings.npz": "631b714a9dee688c5cd1d62fb10ee5d5866245db6ddb98d916ca4a421d7e4ad1",
+    "inputs/encoder.json": "afe2169e68a0ab1c4a0c8ba3f7fb6c11e9848ed56608e83917a3198c03c9bbe3",
+    "results/fitted_heads.npz": "86cc3b412b5c56f92bdc29abb5648b18b9c2738308c60c99071f0095d5379cae",
+    "results/partitions.csv": "55220f52e758572668d4db8cf01de4c6a94aaa450f100ea03b27384c69f3ecab",
+    "results/fit_summary.json": "cdb52c6ceb5971bd368fe7efdb6bbae7489d833330dd488d9a26706fd64c6015",
+    "run_pilot.py": "eebd2febdc945691c25221c957bb0e9bd45b58523c8b5b0ee87247d2bd8f5198",
+    "prepare_inputs.py": "f459ed048dc1d4ee810422f2761a8011b5653bfca21d6a91f1d6da1fae5df0d8",
+    "reference_replay.py": "05e613b356e824046b48aa2ae450390fab0cc8aad7d6b21b8bcf274d275dec49",
+    "requirements.txt": "eea9ac0121a80808a117914a8349dfdc4a712aacc357bfcd094d1bce27775e82"
+  },
+  "analysis": {
+    "PROTOCOL.md": "d983220b25fe5b31318aee7a307de29f30ddb8db5ae78d0cccc90c2ddc40221b",
+    "common.py": "e60001d1a50eba3b827dcf466eb10dd4508c8fa70895548103b75b18f97d3d90",
+    "lock.py": "a09a2792297f5ec1329ddf1ea9f7fe30009bb6c1a27ebb2f692611458f5034e6",
+    "confirm.py": "5611c7b613552ab6fdee63795a17ce66485c13c4f7164a2bef1ae4c2ece5ae31",
+    "analyse.py": "8ff3ab6a7ac102e70dcc93db2680b18bc308cd022799cd3eaf359c19c781c582",
+    "verify_results.py": "cadfba98a771bcb5c8a221fcec49c9b3ec14227d66c9305748e09cc50fa4c5b4",
+    "results/histories.csv": "ab5d52f81ad2810a2e09a4f63ba781875cdae17366fc900f0cc5737362d06eb8"
+  }
+}

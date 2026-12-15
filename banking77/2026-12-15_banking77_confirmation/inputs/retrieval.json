@@ -1,0 +1,8 @@
+{
+  "requested_utc": "2026-12-14T17:10:08.014551+00:00",
+  "received_utc": "2026-12-14T17:10:08.515706+00:00",
+  "source_url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/9d081458ff52e53cf7e848f414e6e9344e4e6696/banking_data/test.csv",
+  "byte_count": 239961,
+  "sha256": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+  "lock_sha256": "79a222c1e0d9ee74fcc97c595b632fcaa9a0e844e04128f859d5030520427f7a"
+}

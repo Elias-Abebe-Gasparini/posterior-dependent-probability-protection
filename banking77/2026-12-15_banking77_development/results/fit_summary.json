@@ -1,0 +1,78 @@
+{
+  "partitions": {
+    "reference": 3967,
+    "adaptation": 1998,
+    "tuning": 999,
+    "history": 999,
+    "development": 2036
+  },
+  "reference": {
+    "temperature": 0.6,
+    "validation": {
+      "0.6": 0.32868143376527165,
+      "0.8": 0.4225670349249784,
+      "1.0": 0.5867236592300772,
+      "1.25": 0.8586277639162224,
+      "1.5": 1.1574826643775045
+    },
+    "iterations": 75
+  },
+  "families": {
+    "card_payments": {
+      "support": [
+        "card_payment_fee_charged",
+        "card_payment_not_recognised",
+        "card_payment_wrong_exchange_rate",
+        "declined_card_payment",
+        "pending_card_payment",
+        "reverted_card_payment?"
+      ],
+      "amplitudes": {
+        "ordinary": 0.5,
+        "fixed": 0.25,
+        "dynamic": 0.25
+      },
+      "adaptation_rows": 199
+    },
+    "cash_withdrawals": {
+      "support": [
+        "cash_withdrawal_charge",
+        "cash_withdrawal_not_recognised",
+        "declined_cash_withdrawal",
+        "pending_cash_withdrawal",
+        "wrong_amount_of_cash_received",
+        "wrong_exchange_rate_for_cash_withdrawal"
+      ],
+      "amplitudes": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5
+      },
+      "adaptation_rows": 198
+    },
+    "transfers": {
+      "support": [
+        "balance_not_updated_after_bank_transfer",
+        "cancel_transfer",
+        "declined_transfer",
+        "failed_transfer",
+        "pending_transfer",
+        "transfer_fee_charged",
+        "transfer_into_account",
+        "transfer_not_received_by_recipient",
+        "transfer_timing"
+      ],
+      "amplitudes": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5
+      },
+      "adaptation_rows": 265
+    }
+  },
+  "python": "3.13.5",
+  "scipy": "1.16.0",
+  "numpy": "2.3.1",
+  "protocol_sha256": "675c9e182403b2d15d63aa4ee921009531fae61a73175a7b6405ca1056f754dd",
+  "replay_reference_sha256": "05e613b356e824046b48aa2ae450390fab0cc8aad7d6b21b8bcf274d275dec49"
+}
