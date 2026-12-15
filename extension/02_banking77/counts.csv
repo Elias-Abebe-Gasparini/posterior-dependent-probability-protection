@@ -1,0 +1,13 @@
+workload,method,outside_correct,outside_total,inside_correct,inside_total,correct_total,total,misroutes
+primary_75,ordinary,7484,8376,756,840,8240,9216,232
+primary_75,dynamic,7501,8376,756,840,8257,9216,211
+primary_75,fixed,7533,8376,751,840,8284,9216,166
+primary_75,frozen,7583,8376,736,840,8319,9216,83
+natural,ordinary,7566,8376,748,840,8314,9216,108
+natural,dynamic,7567,8376,748,840,8315,9216,107
+natural,fixed,7570,8376,748,840,8318,9216,101
+natural,frozen,7583,8376,736,840,8319,9216,83
+stress_100,ordinary,7426,8376,765,840,8191,9216,314
+stress_100,dynamic,7454,8376,765,840,8219,9216,282
+stress_100,fixed,7497,8376,757,840,8254,9216,216
+stress_100,frozen,7583,8376,736,840,8319,9216,83

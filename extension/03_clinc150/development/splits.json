@@ -1,0 +1,20 @@
+{
+  "train": {
+    "n": 15000,
+    "excluded": {
+      "overlap": 0,
+      "ambiguous": 0,
+      "duplicate": 0
+    },
+    "sha256": "30188119cf9f86fc9db27e1c22442d091cb5cb0913c9496f945fe11e7a02a28f"
+  },
+  "validation": {
+    "n": 2997,
+    "excluded": {
+      "overlap": 3,
+      "ambiguous": 0,
+      "duplicate": 0
+    },
+    "sha256": "fbd545b46c611c4a7ba4b48cae6c7f09bb5b59f33ff56206ad1cd366c85cdfaa"
+  }
+}

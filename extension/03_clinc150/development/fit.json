@@ -1,0 +1,257 @@
+{
+  "15001": {
+    "ref": {
+      "iterations": 41,
+      "temperature": 0.6,
+      "validation": [
+        0.26262263135460917,
+        0.4225186206718861,
+        0.6919574919847788,
+        1.1188133295860812,
+        1.5511579963406372
+      ]
+    },
+    "choices": {
+      "auto_and_commute": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 0.5
+      },
+      "banking": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 0.5
+      },
+      "credit_cards": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 0.5
+      },
+      "home": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 0.5
+      },
+      "kitchen_and_dining": {
+        "ordinary": 1.0,
+        "fixed": 1.0,
+        "dynamic": 1.0,
+        "cap": 1.0,
+        "issued": 1.0
+      },
+      "meta": {
+        "ordinary": 1.0,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 1.0
+      },
+      "small_talk": {
+        "ordinary": 1.0,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 1.0
+      },
+      "travel": {
+        "ordinary": 1.0,
+        "fixed": 0.5,
+        "dynamic": 1.0,
+        "cap": 1.0,
+        "issued": 1.0
+      },
+      "utility": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 0.5
+      },
+      "work": {
+        "ordinary": 1.0,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 1.0
+      }
+    }
+  },
+  "15002": {
+    "ref": {
+      "iterations": 43,
+      "temperature": 0.6,
+      "validation": [
+        0.26852405405288887,
+        0.4281749071206188,
+        0.697166152972753,
+        1.123363821008126,
+        1.5551756828856718
+      ]
+    },
+    "choices": {
+      "auto_and_commute": {
+        "ordinary": 1.0,
+        "fixed": 1.0,
+        "dynamic": 1.0,
+        "cap": 0.5,
+        "issued": 1.0
+      },
+      "banking": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 0.5
+      },
+      "credit_cards": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 0.5
+      },
+      "home": {
+        "ordinary": 1.0,
+        "fixed": 0.5,
+        "dynamic": 1.0,
+        "cap": 0.5,
+        "issued": 1.0
+      },
+      "kitchen_and_dining": {
+        "ordinary": 1.0,
+        "fixed": 1.0,
+        "dynamic": 1.0,
+        "cap": 1.0,
+        "issued": 1.0
+      },
+      "meta": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 0.5
+      },
+      "small_talk": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 0.5
+      },
+      "travel": {
+        "ordinary": 1.0,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 1.0
+      },
+      "utility": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 0.5
+      },
+      "work": {
+        "ordinary": 1.0,
+        "fixed": 0.5,
+        "dynamic": 1.0,
+        "cap": 0.5,
+        "issued": 1.0
+      }
+    }
+  },
+  "15003": {
+    "ref": {
+      "iterations": 43,
+      "temperature": 0.6,
+      "validation": [
+        0.2569642468362957,
+        0.4182240074831432,
+        0.6889943794841636,
+        1.117256731651663,
+        1.5504829951279153
+      ]
+    },
+    "choices": {
+      "auto_and_commute": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 0.5
+      },
+      "banking": {
+        "ordinary": 1.0,
+        "fixed": 1.0,
+        "dynamic": 1.0,
+        "cap": 1.0,
+        "issued": 1.0
+      },
+      "credit_cards": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 0.5
+      },
+      "home": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 0.5
+      },
+      "kitchen_and_dining": {
+        "ordinary": 1.0,
+        "fixed": 1.0,
+        "dynamic": 1.0,
+        "cap": 1.0,
+        "issued": 1.0
+      },
+      "meta": {
+        "ordinary": 1.0,
+        "fixed": 1.0,
+        "dynamic": 1.0,
+        "cap": 1.0,
+        "issued": 1.0
+      },
+      "small_talk": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 0.5
+      },
+      "travel": {
+        "ordinary": 1.0,
+        "fixed": 0.5,
+        "dynamic": 1.0,
+        "cap": 1.0,
+        "issued": 1.0
+      },
+      "utility": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 0.5
+      },
+      "work": {
+        "ordinary": 0.5,
+        "fixed": 0.5,
+        "dynamic": 0.5,
+        "cap": 0.5,
+        "issued": 0.5
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "checks": 134,
+  "protected_feedback_minimum": 0.4999999999999998,
+  "probe_rows": 429,
+  "shape": [
+    2,
+    1,
+    1,
+    10,
+    6,
+    429
+  ],
+  "pass": true,
+  "split": "validation"
+}

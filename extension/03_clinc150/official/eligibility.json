@@ -1,0 +1,10 @@
+{
+  "sha256": "3e60e45b25bf86543aa5df8ba4fcc674114164e6184f0197690648c2908d0102",
+  "raw_in_scope": 4500,
+  "retained": 4498,
+  "excluded": {
+    "overlap": 2,
+    "ambiguous": 0,
+    "duplicate": 0
+  }
+}

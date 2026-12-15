@@ -1,0 +1,36 @@
+{
+  "misroutes": {
+    "alignment": "matched",
+    "workload": "primary75",
+    "comparator": "ordinary",
+    "baseline": 1061,
+    "dynamic": 945,
+    "prevented": 117,
+    "introduced": 1,
+    "distinct_changed": 114,
+    "exact_recoveries": 105,
+    "lost_exact": 1,
+    "improved_domains": 9,
+    "relative_pct": 10.933081998114986,
+    "per_1000": 0.9551570245211845,
+    "lo": 0.7740065543533764,
+    "hi": 1.1445416069693504,
+    "inside_pp": -0.014821402104647774,
+    "inside_lo": -0.03705350526159723,
+    "inside_hi": 0.0
+  },
+  "accuracy": {
+    "alignment": "matched",
+    "workload": "primary75",
+    "comparator": "fixed",
+    "share": 0.75,
+    "dynamic_pct": 94.70361312846862,
+    "comparator_pct": 94.59389358233288,
+    "difference_pp": 0.1097195461357281,
+    "lo": 0.043434942278899394,
+    "hi": 0.18280243894407555
+  },
+  "routing_pass": true,
+  "both_pass": true,
+  "request_count": 4498
+}

@@ -1,0 +1,13 @@
+{
+  "checks": 1560,
+  "protected_feedback_minimum": 0.4999999999999998,
+  "probe_rows": 4498,
+  "shape": [
+    2,
+    4,
+    3,
+    10,
+    6,
+    4498
+  ]
+}

@@ -25,6 +25,22 @@ The fixed floor intervened at 44,216 positions. At 20,681 of these, the local mi
 
 On the official BANKING77 test, after a concentrated feedback history, dynamic protection at matched specialist strength prevented 21 cross-family errors and introduced none over 8,376 outside-family evaluations. Seventeen changes recovered the exact intent. The equal-family reduction was 2.54 errors per 1,000 (95% paired interval 1.47 to 3.70). The separately tuned policy comparison also reflects a difference in card-payment specialist strength. [Routing results, design and reproduction instructions](banking77/README.md)
 
+## The cost of restricting the correction
+
+[Theorem 2 and its proof](extension/01_theory/PROOF.md) give the sharp worst-case excess specialist divergence at a fixed context. If a rule must meet the local floor for every posterior weight and may return at most K distinct corrected distributions, its optimal worst-case excess is B/K. B is the divergence of the fixed projection. The statement concerns the cost of changing the specialist distribution. A smaller change need not improve classification.
+
+## When the two protected rules differ
+
+At matched specialist strength, following 12 in-domain labels among 16 feedback requests, protection reduced outside-to-adapted misroutes relative to ordinary mixing by **9.1% on BANKING77** (232 to 211) and **10.9% on CLINC150** (1,061 to 945). On CLINC150 the latter reduction amounts to 0.955 per 1,000 outside evaluations (95% paired interval 0.774 to 1.145). It diminished to 0.016 per 1,000 under feedback drawn from the training pool.
+
+The solid marker shows the prespecified CLINC150 comparison with the equally protected fixed rule. The posterior-dependent rule led by 0.110 percentage points in exact accuracy at a 75% in-domain share of subsequent requests (95% paired interval 0.043 to 0.183). At the benchmark share of 10%, the fixed rule led by 0.106 points and the frozen classifier had the highest accuracy. These are standardised comparisons under simulated feedback. Each query is resampled jointly across its associated domains and fits.
+
+![Difference in exact accuracy between posterior-dependent and fixed protection by in-domain share on BANKING77 and CLINC150. The fixed rule leads at low shares and the posterior-dependent rule at high shares.](extension/figures/traffic_comparison.png)
+
+[Study materials and instructions](extension/README.md) · [BANKING77 traffic analysis](extension/02_banking77/RESULTS.md) · [CLINC150 protocol](extension/03_clinc150/PROTOCOL.md) · [Results](extension/03_clinc150/official/decision.json)
+
+Run `python -B extension/verify.py` from the repository root to verify the checksums, test the proof numerically and regenerate the routing comparisons. Add `--predict` to recompute CLINC150 predictions from the fitted heads and saved embeddings. These checks require no downloads after installing the dependencies.
+
 ## Supporting analyses
 
 | Files in `supporting/` | What can be checked |
@@ -39,7 +55,7 @@ On the identifier panel, three adaptive predictors were each correct on the same
 
 ## Sources and scope
 
-The two UCI datasets underpin the geometric diagnostic. The frozen language models and original language corpora can be obtained from their providers. The exact revisions used for the language experiments are in [the upstream revision list](supporting/upstream_revisions.json). Upstream pretrained weights, original request and corpus text, tokenised windows, source code examples, generated identifiers, and the author's private archive are excluded from this distribution. The BANKING77 folder supplies the fitted routing heads, representations and training-only history assignments for a causal replay. In the language-model experiments, replay starts from recorded probabilities or outcomes. An independent refit would also require obtaining the upstream assets, recreating the feature extraction and rerunning model fitting.
+The [CLINC150 materials](extension/03_clinc150/README.md) include source attribution, the original local protocol lock, numerical records and refitting instructions. The two UCI datasets underpin the geometric diagnostic. The frozen language models and original language corpora can be obtained from their providers. The exact revisions used for the language experiments are in [the upstream revision list](supporting/upstream_revisions.json). Upstream pretrained weights, original request and corpus text, tokenised windows, source code examples, generated identifiers, and the author's private archive are excluded from this distribution. The BANKING77 folder supplies the fitted routing heads, representations and training-only history assignments for a causal replay. In the language-model experiments, replay starts from recorded probabilities or outcomes. An independent refit would also require obtaining the upstream assets, recreating the feature extraction and rerunning model fitting.
 
 The original sources retain their respective terms. In particular, CodeSearchNet documents separate licences for the repositories contributing its code samples. SciQ carries a non-commercial licence and the AG News card identifies research-use restrictions. See the [CodeSearchNet licence notes](https://github.com/github/CodeSearchNet#licenses), [SciQ dataset card](https://huggingface.co/datasets/allenai/sciq), [AG News dataset card](https://huggingface.co/datasets/fancyzhx/ag_news), [UCI optical digits](https://doi.org/10.24432/C50P49) and [UCI diagnostic breast cancer](https://doi.org/10.24432/C5DW2B).
 
@@ -47,4 +63,4 @@ The original sources retain their respective terms. In particular, CodeSearchNet
 
 The original code and accompanying software documentation are released under the [MIT licence](LICENSE). Original derived numerical data are released under [CC BY 4.0](LICENSE-DATA.md). The upstream sources retain their own terms.
 
-Cite Elias Abebe Gasparini, *Online learning with posterior-dependent probability protection — numerical reproduction materials*, commit 4f55c4a (2026). [Permanent numerical snapshot](https://github.com/Elias-Abebe-Gasparini/posterior-dependent-probability-protection/tree/4f55c4a5206610be8e029e9670e97aef72b49f84) · [Citation metadata](CITATION.cff)
+Cite Elias Abebe Gasparini, *Online learning with posterior-dependent probability protection — numerical reproduction materials*, version 1.2.0 (2026). [Versioned release](https://github.com/Elias-Abebe-Gasparini/posterior-dependent-probability-protection/releases/tag/v1.2.0) · [Citation metadata](CITATION.cff)

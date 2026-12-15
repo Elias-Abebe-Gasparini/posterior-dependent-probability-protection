@@ -1,0 +1,11 @@
+{
+  "contexts": 60,
+  "active_contexts": 45,
+  "optimisations": 240,
+  "menu_checks": 300300,
+  "max_optimisation_error": 5.048189093111954e-13,
+  "max_menu_error": 3.885780586188048e-16,
+  "min_floor_slack": -2.7755575615628914e-17,
+  "numpy": "2.3.1",
+  "scipy": "1.16.0"
+}

@@ -1,0 +1,6 @@
+{
+  "locked": "2026-12-15T11:50:16.930817+00:00",
+  "lock_sha256": "b8fd6f458a08d2eb4bcdb9077851b0f19594fef8be1e43a368966380850eb620",
+  "retrieval_started": "2026-12-15T11:50:54.618570+00:00",
+  "url": "https://huggingface.co/datasets/clinc/clinc_oos/resolve/155b9c710419136e17307b80d0a13e68cd46b4ec/plus/test-00000-of-00001.parquet"
+}

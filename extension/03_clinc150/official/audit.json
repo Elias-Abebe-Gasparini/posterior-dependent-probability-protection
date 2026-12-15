@@ -1,0 +1,14 @@
+{
+  "checked_utc": "2026-12-15T12:01:00.374434+00:00",
+  "lock": "b8fd6f458a08d2eb4bcdb9077851b0f19594fef8be1e43a368966380850eb620",
+  "locked_utc": "2026-12-15T11:50:16.930817+00:00",
+  "first_retrieval_utc": "2026-12-15T11:50:54.618570+00:00",
+  "decision_sha256": "03e21e57e6b39bb06da095c7f300f248189e4523d70f62aeb097182dbed60515",
+  "aggregate_rows": 48,
+  "domain_seed_rows": 1440,
+  "resamples": 5000,
+  "distinct_requests": 4498,
+  "minimum_protected_ratio": 0.4999999999999997,
+  "independent_predictions": 1560,
+  "status": "passed"
+}
